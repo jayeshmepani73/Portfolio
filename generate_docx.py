@@ -409,13 +409,13 @@ def build_docx():
     add_bullet(doc, "Engineered production web architectures with Laravel, optimizing complex database workflows, Eloquent ORM queries, and RESTful API endpoints.")
     add_bullet(doc, "Implemented secure backend services, database migrations, and caching layers to ensure high availability and robust performance.")
 
-    add_experience_header(doc, "WRTeam", "May 2024 – June 2024", "PHP Developer Intern", "Remote")
-    add_bullet(doc, "Engineered and tested PHP web applications, improving codebase efficiency by 50%+ through dynamic fetching optimizations that significantly reduced file count and code volume.")
-    add_bullet(doc, "Built secure API endpoints and collaborated on cross-functional agile teams to deliver commercial client solutions.")
-
     add_experience_header(doc, "CodSoft", "Jun 2024 – Jul 2024", "Flutter Developer Intern", "Remote")
     add_bullet(doc, "Built 4 cross-platform mobile applications with Flutter and Dart, implementing responsive UI components, state management, and local SQLite data persistence.")
     add_bullet(doc, "Conducted code reviews and optimized app performance across Android and iOS targets.")
+
+    add_experience_header(doc, "WRTeam", "May 2024 – Jun 2024", "PHP Developer Intern", "Remote")
+    add_bullet(doc, "Engineered and tested PHP web applications, improving codebase efficiency by 50%+ through dynamic fetching optimizations that significantly reduced file count and code volume.")
+    add_bullet(doc, "Built secure API endpoints and collaborated on cross-functional agile teams to deliver commercial client solutions.")
 
     add_experience_header(doc, "CodSoft", "May 2024 – Jun 2024", "Python Programming Intern", "Remote")
     add_bullet(doc, "Constructed algorithmic automation suites, object-oriented software architectures, and backend scripting solutions across 5 Python applications spanning user management, game logic, security, and task management.")
@@ -457,11 +457,11 @@ def build_docx():
         [
             ("GitHub", "https://github.com/jayeshmepani/cssforge"),
         ],
-        "Rust (Edition 2024), Ratatui TUI, AST Parser, Crates.io",
+        "Rust (Edition 2024), Ratatui TUI, AST Parser, Crates.io (v0.7.0)",
     )
-    add_bullet(doc, "Engineered a safety-first, lossless semantic CSS refactoring engine and interactive terminal workbench in Rust (Edition 2024), published on Crates.io.")
+    add_bullet(doc, "Engineered a safety-first, lossless semantic CSS refactoring engine (v0.7.0) and interactive terminal workbench in Rust (Edition 2024), published on Crates.io.")
     add_bullet(doc, "Implemented 28 AST transformation rules modernizing flat legacy CSS into native nesting, Range media queries, @layer consolidation, and :is() factoring, with semantic-preserving deduplication and pruning.")
-    add_bullet(doc, "Supported raw stylesheets and embedded style blocks within Blade, Vue, Svelte, Astro, Twig, ERB, Handlebars, and HTML templates.")
+    add_bullet(doc, "Supported raw stylesheets and embedded style blocks across 8 template formats: Blade, Vue, Svelte, Astro, Twig, ERB, Handlebars, and HTML.")
 
     add_project_header(
         doc,
